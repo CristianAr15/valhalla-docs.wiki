@@ -23,8 +23,8 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 ### 🧪 **Pruebas**
 
 * [Planes de Prueba](https://drive.google.com/drive/folders/1jRwFKFy3hndG7-5XYFO0H9Nzb0LrqsXh?usp=drive_link)
-* [Casos de Prueba](Pruebas/Casos-de-Prueba.md)
-* [Pruebas Unitarias](Pruebas/Pruebas-Unitarias.md)
+* [Casos de Prueba](https://drive.google.com/drive/folders/1dK6JIcDXAleff46rG0oY-chTwRPXeXqb?usp=drive_link)
+* [Pruebas Unitarias](https://drive.google.com/drive/folders/1zytKED9gDvkBkVeWD06f2Un4Y0t6tqU1?usp=drive_link)
 
 ### 🚀 **Despliegue**
 
