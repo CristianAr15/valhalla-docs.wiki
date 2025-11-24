@@ -1,45 +1,37 @@
-# 🏛️ Documentación Oficial – Valhalla
+# 🛡️ Proyecto Valhalla – Wiki Oficial
 
-Bienvenido a la Wiki del proyecto **Valhalla**. Aquí encontrarás toda la información técnica y funcional del sistema.
+Bienvenido a la documentación oficial del proyecto **Valhalla**, una plataforma destinada a la gestión de usuarios, visitantes, seguridad y herramientas administrativas para conjuntos residenciales.
 
-## 📘 Contenido Principal
-
-### 1. Introducción
-- [Visión general](./vision-general)
-- [Arquitectura del sistema](./arquitectura-general)
-- [Repositorios del proyecto](./repositorios)
-- [Roles del sistema](./roles-del-sistema)
-
-### 2. Manuales de Usuario
-- [Manual Web](./manual-frontend-web)
-- [Manual Móvil](./manual-frontend-movil)
-- [Manual Administrador](./manual-administrador)
-- [Manual Vigilante](./manual-vigilante)
-
-### 3. Documentación Técnica
-- [Backend](./backend)
-- [Frontend Web](./frontend-web)
-- [Frontend Móvil](./frontend-movil)
-- [Diagramas](./diagramas)
-
-### 4. Pruebas
-- [Plan de Pruebas](./plan-de-pruebas)
-- [Casos de Prueba](./casos-de-prueba)
-- [Pruebas Unitarias](./pruebas-unitarias)
-- [Matriz de Riesgos](./matriz-de-riesgos)
-- [Checklist QA](./checklist-qa)
-
-### 5. Despliegue e Implantación
-- [Plan de Implantación](./plan-implantacion)
-- [Plan de Instalación](./plan-instalacion)
-- [Plan de Migración](./plan-migracion)
-- [Plan de Respaldo](./plan-respaldo)
-- [Checklist de Implantación](./checklist-implantacion)
+Esta Wiki recopila toda la información técnica, funcional, operativa y de despliegue del sistema.
 
 ---
 
-## 🧩 Repositorios
+## 📚 Contenido Principal
 
-- Backend: https://github.com/Artbaddon/vallhalla-backend  
-- Frontend Web: https://github.com/Artbaddon/vallhalla-frontend-final  
-- App Móvil: https://github.com/Artbaddon/valhalla_android  
+### 👤 **Manuales de Usuario**
+- [Manual General](Manual-de-Usuario/Manual-General.md)
+- [Manual de Usuario – Vigilante Web](Manual-de-Usuario/Manual-Vigilante-Web.md)
+- [Manual de Usuario – App Móvil](Manual-de-Usuario/Manual-App.md)
+
+### ⚙️ **Documentación Técnica**
+- [Descripción Técnica del Proyecto](Documentacion-Tecnica/Documento-Tecnico.md)
+- [Arquitectura del Sistema](Documentacion-Tecnica/Arquitectura.md)
+- [Diagramas de Clase](Documentacion-Tecnica/Diagramas-Clase.md)
+
+### 🧪 **Pruebas**
+- [Planes de Prueba](Pruebas/Planes-de-Prueba.md)
+- [Casos de Prueba](Pruebas/Casos-de-Prueba.md)
+- [Pruebas Unitarias](Pruebas/Pruebas-Unitarias.md)
+
+### 🚀 **Despliegue**
+- [Plan de Instalación](Despliegue/Plan-Instalacion.md)
+- [Plan de Migración](Despliegue/Plan-Migracion.md)
+- [Plan de Respaldo](Despliegue/Plan-Respaldo.md)
+- [Checklist de Implantación](Despliegue/Checklist-Implantacion.md)
+- [Matriz de Riesgos](Despliegue/Matriz-de-Riesgos.md)
+
+### 📄 **Sobre el Proyecto**
+- [Documento General del Proyecto](Sobre-el-Proyecto/Documento-de-Proyecto.md)
+- [Requerimientos del Sistema](Sobre-el-Proyecto/Requerimientos.md)
+
+---
