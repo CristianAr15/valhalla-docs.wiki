@@ -22,22 +22,6 @@ Revisión de estabilidad, navegación y flujos principales.
 
 Lineamientos para la ejecución y seguimiento de las pruebas.
 
-📌 Contenido del Plan
-
-El documento del Drive incluye:
-
-Alcance del plan
-
-Estrategia de pruebas
-
-Recursos necesarios
-
-Matriz o plan de ejecución
-
-Criterios de entrada y salida
-
-Riesgos asociados al proceso de pruebas
-
 ✔️ Estado
 
 El plan se encuentra documentado y disponible, sujeto a actualizaciones conforme avance el proyecto.
