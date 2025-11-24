@@ -29,17 +29,21 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 
 ### 🚀 **Despliegue**
 
-* [Plan de Instalación](Despliegue/Plan-Instalacion.md)
-* [Plan de Migración](Despliegue/Plan-Migracion.md)
-* [Plan de Respaldo](Despliegue/Plan-Respaldo.md)
-* [Checklist de Implantación](Despliegue/Checklist-Implantacion.md)
-
-
-* [Matriz de Riesgos](Despliegue/Matriz-de-Riesgos.md)
+* [Plan de Instalación](https://docs.google.com/document/d/1fJoLeDmyGQMsNuKmN4eAtLnvlBSPu-10oWcKk32s46Y/edit?usp=drive_link)
+* [Plan de Migración](https://docs.google.com/document/d/1O24Xkt5pl7kMMZqpS0oQFmrKyGggDVxPuA_iizV4eIM/edit?usp=drive_link)
+* [Plan de Respaldo](https://docs.google.com/document/d/136G7eacaSghPrHD3dav3Uo0p53YpPlh1aSqwy8zXGXA/edit?usp=drive_link)
+* [Checklist de Implantación](https://docs.google.com/document/d/1oDxX4EVYqYYbFqmtk7pcjJPhejgmBkES7ntxaVCOFng/edit?usp=drive_link)
+* [Plan de Implantación](https://docs.google.com/document/d/1LLICQu9_GsEHtGgAr4qnyJ6sNHYTmTFyOJpdppEWI0g/edit?usp=drive_link)
+* [Plan de Implantación - Cronograma](https://docs.google.com/document/d/1LLICQu9_GsEHtGgAr4qnyJ6sNHYTmTFyOJpdppEWI0g/edit?usp=drive_link)
+* [Matriz de Riesgos](https://docs.google.com/document/d/1lQbVR_oUumuRxwCl-LDxhpYENV37NxrsrnmnH7kGXmE/edit?usp=drive_link)
+* [Documento de Arquitectura del Sistema (DAS)](https://docs.google.com/document/d/1ht1bcmpObiZD3s6t_A_c6hkNgyuW5MtN5XdOSrAdyi0/edit?usp=drive_link)
+* [INVENTARIO DE CONDICIONES DEL SOFTWARE](https://docs.google.com/document/d/1qGjyI74yH_UyAn24g0sLZCYwchXoKR-17RtLRobYDgA/edit?usp=drive_link)
 
 ### 📄 **Sobre el Proyecto**
 
 * [Documento General del Proyecto](Sobre-el-Proyecto/Documento-de-Proyecto.md)
-* [Requerimientos del Sistema](Sobre-el-Proyecto/Requerimientos.md)
+* [Requerimientos del Sistema Web](Sobre-el-Proyecto/Requerimientos.md)
+* [Requerimientos del Sistema Movil](Sobre-el-Proyecto/Requerimientos.md)
+
 
 ---
