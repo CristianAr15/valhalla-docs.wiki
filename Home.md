@@ -31,7 +31,8 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 * [Plan de Instalación](Despliegue/Plan-Instalacion.md)
 * [Plan de Migración](Despliegue/Plan-Migracion.md)
 * [Plan de Respaldo](Despliegue/Plan-Respaldo.md)
-* [Checklist de Implantación](Despliegue/Checklist-Implantacion.md)
+* [Checklist de Implantación][[Despliegue/Checklist-Implantacion]]
+
 * [Matriz de Riesgos](Despliegue/Matriz-de-Riesgos.md)
 
 ### 📄 **Sobre el Proyecto**
