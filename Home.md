@@ -10,7 +10,7 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 
 ### 👤 **Manuales de Usuario**
 
-* [Manual General](Manual-de-Usuario/Manual-General.md)
+* [Manual de Usuario - Propietario Web](https://docs.google.com/document/d/1pRVIfqKj6MhcXFwfQTDauC8ACZ1rZ5YSzmn3i_l-m2k/edit?usp=drive_link)
 * [Manual de Usuario – Vigilante Web](Manual-de-Usuario/Manual-Vigilante-Web.md)
 * [Manual de Usuario – App Móvil](Manual-de-Usuario/Manual-App.md)
 
