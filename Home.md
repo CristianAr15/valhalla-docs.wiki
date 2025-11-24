@@ -22,8 +22,9 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 
 ### ⚙️ **Documentación Técnica**
 
-* [Descripción Técnica del Proyecto](Documentacion-Tecnica/Documento-Tecnico.md)
-* [Arquitectura del Sistema](Documentacion-Tecnica/Arquitectura.md)
+* [Documento Técnico Web](https://docs.google.com/document/d/11YhfCKhW7keNAFG8O7YMqSvs9j80ng8wKG_3fO6la2w/edit?usp=drive_link)
+* [Documento Técnico Movil](https://docs.google.com/document/d/1DA53BPry9tDa1ZjUW4t8wo1N5krXveZ0CwJAxBa0ugM/edit?usp=drive_link)
+* [Arquitectura del Sistema](https://docs.google.com/document/d/1ht1bcmpObiZD3s6t_A_c6hkNgyuW5MtN5XdOSrAdyi0/edit?usp=drive_link)
 * [Diagramas de Clase](Documentacion-Tecnica/Diagramas-Clase.md)
 
 ### 🧪 **Pruebas**
@@ -41,14 +42,14 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 * [Plan de Implantación](https://docs.google.com/document/d/1LLICQu9_GsEHtGgAr4qnyJ6sNHYTmTFyOJpdppEWI0g/edit?usp=drive_link)
 * [Plan de Implantación - Cronograma](https://docs.google.com/document/d/1LLICQu9_GsEHtGgAr4qnyJ6sNHYTmTFyOJpdppEWI0g/edit?usp=drive_link)
 * [Matriz de Riesgos](https://docs.google.com/document/d/1lQbVR_oUumuRxwCl-LDxhpYENV37NxrsrnmnH7kGXmE/edit?usp=drive_link)
-* [Documento de Arquitectura del Sistema (DAS)](https://docs.google.com/document/d/1ht1bcmpObiZD3s6t_A_c6hkNgyuW5MtN5XdOSrAdyi0/edit?usp=drive_link)
 * [INVENTARIO DE CONDICIONES DEL SOFTWARE](https://docs.google.com/document/d/1qGjyI74yH_UyAn24g0sLZCYwchXoKR-17RtLRobYDgA/edit?usp=drive_link)
 
 ### 📄 **Sobre el Proyecto**
 
-* [Documento General del Proyecto](Sobre-el-Proyecto/Documento-de-Proyecto.md)
-* [Requerimientos del Sistema Web](Sobre-el-Proyecto/Requerimientos.md)
-* [Requerimientos del Sistema Movil](Sobre-el-Proyecto/Requerimientos.md)
+* [Documento General del Proyecto Web](https://docs.google.com/document/d/1Vg9b7Y9FzBgpMcGo0tvlYTh2aUL6jRQ2C1Qc1BtsO-Q/edit?usp=drive_link)
+* [Documento General del Proyecto Movil](https://docs.google.com/document/d/1c4vkX2-DmWmMDWBOCAT1VVjH-DrnN0mQKpanl67Xux0/edit?usp=drive_link)
+* [Requerimientos del Sistema Web](https://docs.google.com/spreadsheets/d/1oqzuQQRdJMZNYeLXeWPwB-4LsKDb5mz7ODfy73_FqHg/edit?usp=drive_link)
+* [Requerimientos del Sistema Movil](https://docs.google.com/spreadsheets/d/1FL6cgsL5F2vH4ieqnfdTqWRyd1Sy_btCWCWFxg4E9W0/edit?usp=drive_link)
 
 
 ---
