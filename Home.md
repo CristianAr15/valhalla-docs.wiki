@@ -22,7 +22,7 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 
 ### 🧪 **Pruebas**
 
-* [Planes de Prueba](Pruebas/Planes-de-Prueba.md)
+* [Planes de Prueba](https://drive.google.com/drive/folders/1jRwFKFy3hndG7-5XYFO0H9Nzb0LrqsXh?usp=drive_link)
 * [Casos de Prueba](Pruebas/Casos-de-Prueba.md)
 * [Pruebas Unitarias](Pruebas/Pruebas-Unitarias.md)
 
