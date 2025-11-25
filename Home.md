@@ -24,6 +24,7 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 
 * [Documento Técnico Web](https://docs.google.com/document/d/11YhfCKhW7keNAFG8O7YMqSvs9j80ng8wKG_3fO6la2w/edit?usp=drive_link)
 * [Documento Técnico Movil](https://docs.google.com/document/d/1DA53BPry9tDa1ZjUW4t8wo1N5krXveZ0CwJAxBa0ugM/edit?usp=drive_link)
+* [Documento De Calidad](https://drive.google.com/file/d/1X9E3sb3xgWQfwk7AqxrIe7wRf7gxqs4p/view?usp=drive_link)
 * [Arquitectura del Sistema](https://docs.google.com/document/d/1ht1bcmpObiZD3s6t_A_c6hkNgyuW5MtN5XdOSrAdyi0/edit?usp=drive_link)
 * [Diagramas de Clase](Documentacion-Tecnica/Diagramas-Clase.md)
 
