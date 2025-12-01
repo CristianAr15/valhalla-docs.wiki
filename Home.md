@@ -39,6 +39,7 @@ Esta Wiki recopila toda la información técnica, funcional, operativa y de desp
 * [Plan de Instalación](https://docs.google.com/document/d/1fJoLeDmyGQMsNuKmN4eAtLnvlBSPu-10oWcKk32s46Y/edit?usp=drive_link)
 * [Plan de Migración](https://docs.google.com/document/d/1O24Xkt5pl7kMMZqpS0oQFmrKyGggDVxPuA_iizV4eIM/edit?usp=drive_link)
 * [Plan de Respaldo](https://docs.google.com/document/d/136G7eacaSghPrHD3dav3Uo0p53YpPlh1aSqwy8zXGXA/edit?usp=drive_link)
+* [Plan de Capacitacion](https://docs.google.com/document/d/1-BldP6H5Oj7sFQND1BQmglEx0G_LKECk8Hk3HFD8RLA/edit?usp=drive_link)
 * [Checklist de Implantación](https://docs.google.com/document/d/1oDxX4EVYqYYbFqmtk7pcjJPhejgmBkES7ntxaVCOFng/edit?usp=drive_link)
 * [Plan de Implantación](https://docs.google.com/document/d/1LLICQu9_GsEHtGgAr4qnyJ6sNHYTmTFyOJpdppEWI0g/edit?usp=drive_link)
 * [Plan de Implantación - Cronograma](https://docs.google.com/document/d/1LLICQu9_GsEHtGgAr4qnyJ6sNHYTmTFyOJpdppEWI0g/edit?usp=drive_link)
